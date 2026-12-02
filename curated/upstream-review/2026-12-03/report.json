@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-03",
+  "change": "Remove one supplementary content-CDN deny selector and protect its shared-image siblings on rebuild.",
+  "evidence": {
+    "issue_url": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/222",
+    "issue_state": "closed",
+    "source_url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Surge-RULE-SET.list",
+    "source_sha256": "6d280dbbb091b4f91ec2dcd8cc7645e187b9fbe7ef0307aaf927a570e56e363e",
+    "snapshot": "AWAvenue-Ads-Rule-Surge-RULE-SET.list",
+    "license": "GPL-3.0"
+  },
+  "removed_selectors": [
+    {
+      "kind": "domain_suffix_set",
+      "host": "p3-tt.byteimg.com"
+    }
+  ],
+  "ordinary_image_hosts": [
+    "p3-tt.byteimg.com",
+    "p6-tt.byteimg.com",
+    "p9-tt.byteimg.com"
+  ],
+  "retained_advertising_hosts": [
+    "p3-ad-sign.byteimg.com",
+    "p6-ad-sign.byteimg.com",
+    "p9-ad-sign.byteimg.com"
+  ],
+  "rule_set": {
+    "repository_path": "curated/native-full/repository-ad-delta.yaml",
+    "sha256": "858d0ca01134a3fbf26ce5273db33f27aa6804e264b1de3a2f32ec211c2382ba",
+    "url": "https://raw.githubusercontent.com/tuohai57/egern-curated/main/curated/native-full/repository-ad-delta.yaml",
+    "counts": {
+      "domain_suffix_set": 337446,
+      "domain_regex_set": 180,
+      "domain_set": 59
+    },
+    "source_url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/a1a3ef83cf7478c8b9cc52bcd2fe30702a7c08d6/wildcard/pro-onlydomains.txt",
+    "source_sha256": "b9f7a06bf551b90a11083c55520053eb370ef7b4f7812fa3286c0425ae270e45"
+  },
+  "module_selection_changed": false,
+  "scripts_or_mitm_changed": false,
+  "checks": {
+    "public_ci_groups_passed": 28,
+    "independent_domain_cases": 78,
+    "personal_path_cases": 501,
+    "targeted_app_path_cases": 205,
+    "cdn_route_and_dns_cases": 6,
+    "financial_domains": 131
+  },
+  "device_verified": false,
+  "advertisement_site_retested": false,
+  "scope": "Exact domain-policy regression and existing processing-chain checks. No claim of iOS rendering, phone DNS/WebRTC acceptance, or complete advertisement removal."
+}

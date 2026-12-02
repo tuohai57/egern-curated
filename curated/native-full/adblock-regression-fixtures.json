@@ -33,7 +33,10 @@
     "heads-fa.spotify.com",
     "click.googleanalytics.com",
     "mobile.events.data.microsoft.com",
-    "uedas.qidian.com"
+    "uedas.qidian.com",
+    "p3-ad-sign.byteimg.com",
+    "p6-ad-sign.byteimg.com",
+    "p9-ad-sign.byteimg.com"
   ],
   "allow": [
     "accounts.google.com",
@@ -70,7 +73,10 @@
     "alicoccdncnc-xn.inter.71edge.com",
     "alicoccdnct-xn.inter.71edge.com",
     "pay.sboot.cn",
-    "a0.app.xiaomi.com"
+    "a0.app.xiaomi.com",
+    "p3-tt.byteimg.com",
+    "p6-tt.byteimg.com",
+    "p9-tt.byteimg.com"
   ],
   "synthetic_residual_checks": [
     {

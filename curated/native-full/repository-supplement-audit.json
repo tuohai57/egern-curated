@@ -134,20 +134,20 @@
       "pinned_url": "https://raw.githubusercontent.com/QuixoticHeart/rule-set/5eaaa84056bd2164c88ab06fddd2b1ca4472a1af/egern/adrules.yaml"
     }
   },
-  "retained": 337686,
+  "retained": 337685,
   "excluded": {
     "already_rejected_domain": 4135,
-    "business_or_response_protection": 1360,
+    "business_or_response_protection": 1361,
     "already_rejected_keyword": 194,
     "internal_duplicate_or_shadow": 15370,
     "ip_not_imported": 1
   },
   "rule_set": {
     "repository_path": "curated/native-full/repository-ad-delta.yaml",
-    "sha256": "ce348234fbed6f4c020fbbb829dc547114c86d389be1a13fe5063e8599fca51e",
+    "sha256": "858d0ca01134a3fbf26ce5273db33f27aa6804e264b1de3a2f32ec211c2382ba",
     "url": "https://raw.githubusercontent.com/tuohai57/egern-curated/main/curated/native-full/repository-ad-delta.yaml",
     "counts": {
-      "domain_suffix_set": 337447,
+      "domain_suffix_set": 337446,
       "domain_regex_set": 180,
       "domain_set": 59
     },
@@ -5555,9 +5555,12 @@
     "p.kuaidi100.com",
     "p0kc9ym05p.com",
     "p24p75149p.com",
+    "p3-tt.byteimg.com",
     "p33t5y8b97.com",
     "p4ws8zptrrdc6.com",
     "p4wtpoqzihi8v.com",
+    "p6-tt.byteimg.com",
+    "p9-tt.byteimg.com",
     "paddlepaddle.org.cn",
     "page-info.zhihu.com",
     "page.link",
@@ -12398,5 +12401,19 @@
     "zymo.mps.weibo.com",
     "zzpush.58.com"
   ],
-  "scope": "Complete literal feeds from Multi PRO and QuixoticHeart plus five reviewed AWAvenue full-protection exact domains. Ordinary service routing is not rejection. Existing REJECT/processing ownership and business endpoints are subtracted; no benchmark-specific generation. No whole shared-IP or keyword imports."
+  "scope": "Complete literal feeds from Multi PRO and QuixoticHeart plus five reviewed AWAvenue full-protection exact domains. Ordinary service routing is not rejection. Existing REJECT/processing ownership and business endpoints are subtracted; no benchmark-specific generation. No whole shared-IP or keyword imports.",
+  "maintenance_reviews": [
+    {
+      "date": "2026-12-03",
+      "evidence": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/222",
+      "change": "Remove the p3-tt.byteimg.com suffix selector from the supplementary deny set; retain the three independent ad-sign selectors.",
+      "protected_exact_added": [
+        "p3-tt.byteimg.com",
+        "p6-tt.byteimg.com",
+        "p9-tt.byteimg.com"
+      ],
+      "removed_selectors": 1,
+      "device_verified": false
+    }
+  ]
 }

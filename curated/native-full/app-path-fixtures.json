@@ -1054,6 +1054,24 @@
       "name": "米家设备路径反例",
       "url": "https://home.mi.com/review-normal/device",
       "synthetic": true
+    },
+    {
+      "name": "抖音普通图片内容CDN p3-tt.byteimg.com",
+      "url": "https://p3-tt.byteimg.com/review-normal/image.jpg",
+      "synthetic": true,
+      "source": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/222"
+    },
+    {
+      "name": "抖音普通图片内容CDN p6-tt.byteimg.com",
+      "url": "https://p6-tt.byteimg.com/review-normal/image.jpg",
+      "synthetic": true,
+      "source": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/222"
+    },
+    {
+      "name": "抖音普通图片内容CDN p9-tt.byteimg.com",
+      "url": "https://p9-tt.byteimg.com/review-normal/image.jpg",
+      "synthetic": true,
+      "source": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule/issues/222"
     }
   ]
 }

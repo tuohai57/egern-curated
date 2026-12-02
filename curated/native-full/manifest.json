@@ -26955,10 +26955,10 @@
   "extra_rule_sets": [
     {
       "repository_path": "curated/native-full/repository-ad-delta.yaml",
-      "sha256": "ce348234fbed6f4c020fbbb829dc547114c86d389be1a13fe5063e8599fca51e",
+      "sha256": "858d0ca01134a3fbf26ce5273db33f27aa6804e264b1de3a2f32ec211c2382ba",
       "url": "https://raw.githubusercontent.com/tuohai57/egern-curated/main/curated/native-full/repository-ad-delta.yaml",
       "counts": {
-        "domain_suffix_set": 337447,
+        "domain_suffix_set": 337446,
         "domain_regex_set": 180,
         "domain_set": 59
       },
